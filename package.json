@@ -1,0 +1,14 @@
+{
+  "name": "ghadi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ghadi, covoiturage étudiant : application React Native, API Node.js et base MySQL",
+  "scripts": {
+    "installer": "npm install --prefix backend && npm install --prefix mobile",
+    "configurer": "npm run configurer --prefix backend",
+    "bd": "npm run bd --prefix backend",
+    "backend": "npm run dev --prefix backend",
+    "mobile": "npm start --prefix mobile",
+    "test": "npm test --prefix backend"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Ghadi",
+    "slug": "ghadi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icone.png",
+    "scheme": "ghadi",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ma.ghadi.app"
+    },
+    "android": {
+      "package": "ma.ghadi.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFC629",
+        "foregroundImage": "./assets/icone-android.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      ["expo-router", { "sitemap": false }],
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/demarrage.png",
+          "imageWidth": 160,
+          "dark": {
+            "backgroundColor": "#1B1E23",
+            "image": "./assets/demarrage.png"
+          }
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Ghadi utilise la caméra pour scanner le billet des passagers.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Ghadi ouvre tes photos pour choisir ta photo de profil.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

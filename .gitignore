@@ -1,0 +1,11 @@
+node_modules/
+.env
+.expo/
+dist/
+backend/uploads/profils/*
+!backend/uploads/profils/.gitkeep
+*.log
+
+# Des fichiers personnels, inutiles aux autres
+guide-personnel/
+ghadi-a-rendre.zip
