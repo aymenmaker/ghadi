@@ -53,7 +53,14 @@ L'administrateur a son propre espace, avec ses pages et ses couleurs : le poste 
 
 ## Démarrer
 
-Il faut Node.js 22.13 ou plus récent, et MySQL 8. Dans un terminal ouvert dans ce dossier :
+Il faut Git, Node.js 22.13 ou plus récent, et MySQL 8 démarré. Récupère d'abord le projet :
+
+```bash
+git clone https://github.com/aymenmaker/ghadi.git
+cd ghadi
+```
+
+Puis, dans ce dossier :
 
 ```bash
 npm run installer     # télécharge les bibliothèques

@@ -12,11 +12,17 @@ node -v
 
 La réponse doit être `v22.13` ou plus, `v24.3` ou plus, ou `v26`. Sinon, installe la version LTS depuis [nodejs.org](https://nodejs.org).
 
-Il faut aussi MySQL 8, celui que tu utilises avec MySQL Workbench. Pour vérifier qu'il tourne : touche Windows, écris « Services », cherche `MySQL80`. L'état doit être « En cours d'exécution ».
+Il faut aussi MySQL 8, celui que tu utilises avec MySQL Workbench. Pour vérifier qu'il tourne : touche Windows, écris « Services », cherche `MySQL80` ou `MySQL84` (le nom dépend de la version). L'état doit être « En cours d'exécution ».
 
 > XAMPP et WAMP utilisent souvent MariaDB sur le même port. Si l'un des deux est ouvert, arrête son MySQL.
 
 ## 2. Ouvrir le projet
+
+Si tu n'as pas encore le dossier `ghadi`, télécharge-le avec Git :
+
+```bash
+git clone https://github.com/aymenmaker/ghadi.git
+```
 
 1. Ouvre VS Code.
 2. Fichier, puis Ouvrir le dossier, et choisis le dossier `ghadi`.
@@ -124,7 +130,7 @@ Un trajet part alors 40 minutes plus tard : tu peux scanner un billet et démarr
 
 | Ce que tu vois | Ce qu'il faut faire |
 | --- | --- |
-| « MySQL est arrêté » | Démarre le service `MySQL80` dans les Services Windows. |
+| « MySQL est arrêté » | Démarre le service `MySQL80` (ou `MySQL84`) dans les Services Windows. |
 | « Le mot de passe MySQL est faux » | Corrige `BD_MOT_DE_PASSE` dans `backend/.env`, ou relance `npm run configurer`. |
 | « La base « ghadi » n'existe pas » | Lance `npm run bd`. |
 | « Le port 4000 est déjà utilisé » | Le serveur tourne déjà dans une autre fenêtre. Ferme-la. |
